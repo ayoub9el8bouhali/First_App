@@ -12,3 +12,9 @@ ios/** linguist-generated
 linux/** linguist-generated
 macos/** linguist-generated
 windows/** linguist-generated
+
+android/** linguist-vendored
+ios/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+windows/** linguist-vendored
