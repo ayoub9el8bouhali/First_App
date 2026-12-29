@@ -1,0 +1,7 @@
+# Flutter-generated native runner files
+windows/runner/*.cpp linguist-generated
+windows/runner/*.h linguist-generated
+linux/runner/*.cc linguist-generated
+linux/runner/*.h linguist-generated
+linux/flutter/*.cc linguist-generated
+linux/flutter/*.h linguist-generated
