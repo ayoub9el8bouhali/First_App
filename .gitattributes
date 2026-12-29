@@ -5,3 +5,10 @@ linux/runner/*.cc linguist-generated
 linux/runner/*.h linguist-generated
 linux/flutter/*.cc linguist-generated
 linux/flutter/*.h linguist-generated
+
+# Flutter platform scaffolding is generated and should not dominate language stats
+android/** linguist-generated
+ios/** linguist-generated
+linux/** linguist-generated
+macos/** linguist-generated
+windows/** linguist-generated
